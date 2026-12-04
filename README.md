@@ -16,9 +16,10 @@ npm install
 npm test
 ```
 
-| Tag      | Aula            | Estado do código                                   |
-| -------- | --------------- | -------------------------------------------------- |
-| `inicio` | antes da aula 3 | NestJS, Fastify e Vitest configurados, sem domínio |
+| Tag       | Aula                              | Estado do código                                   |
+| --------- | --------------------------------- | -------------------------------------------------- |
+| `inicio`  | antes da aula 3                   | NestJS, Fastify e Vitest configurados, sem domínio |
+| `aula-03` | 3 · Primeiro value object com TDD | `DomainError` e o value object `Rating` (RN-A1)    |
 
 ## Requisitos
 
