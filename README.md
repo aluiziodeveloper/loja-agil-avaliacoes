@@ -16,12 +16,13 @@ npm install
 npm test
 ```
 
-| Tag       | Aula                                     | Estado do código                                   |
-| --------- | ---------------------------------------- | -------------------------------------------------- |
-| `inicio`  | antes da aula 3                          | NestJS, Fastify e Vitest configurados, sem domínio |
-| `aula-03` | 3 · Primeiro value object com TDD        | `DomainError` e o value object `Rating` (RN-A1)    |
-| `aula-04` | 4 · ReviewComment e o fim dos primitivos | O value object `ReviewComment` (RN-A2)             |
-| `aula-05` | 5 · O agregado Review                    | O agregado `Review`, com a moderação (RN-A4)       |
+| Tag       | Aula                                     | Estado do código                                                                                   |
+| --------- | ---------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `inicio`  | antes da aula 3                          | NestJS, Fastify e Vitest configurados, sem domínio                                                 |
+| `aula-03` | 3 · Primeiro value object com TDD        | `DomainError` e o value object `Rating` (RN-A1)                                                    |
+| `aula-04` | 4 · ReviewComment e o fim dos primitivos | O value object `ReviewComment` (RN-A2)                                                             |
+| `aula-05` | 5 · O agregado Review                    | O agregado `Review`, com a moderação (RN-A4)                                                       |
+| `aula-06` | 6 · Caso de uso e porta                  | A porta `ReviewRepository`, o repositório em memória e o caso de uso `SubmitReviewUseCase` (RN-A3) |
 
 ## Requisitos
 
