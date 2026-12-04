@@ -1,6 +1,8 @@
 # Loja Ágil · Avaliações
 
-Código do curso gratuito **DDD e Clean Architecture na prática com NestJS**, no YouTube.
+Código do curso gratuito **DDD e Clean Architecture na prática com NestJS**, no [canal do YouTube](https://www.youtube.com/@JorgeAluizioconexnetworks).
+
+Quer levar este projeto para produção, com Prisma, eventos entre contextos, autenticação, testes end-to-end e deploy? Isso está no curso completo, [NestJS Avançado: DDD, Clean Architecture e TDD](https://www.udemy.com/course/nodejs-avancado-com-clean-architecture-nestjs-typescript/?referralCode=A5171B9985865DF65942), na Udemy.
 
 Neste repositório, você constrói com TDD o contexto **Avaliações** da Loja Ágil: clientes dão nota e comentário aos produtos, e o operador modera. O domínio não depende do NestJS; o framework fica só na borda.
 
